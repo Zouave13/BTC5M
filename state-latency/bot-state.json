@@ -1,0 +1,14 @@
+{
+  "stopped": false,
+  "stoppedAt": null,
+  "stopReason": null,
+  "stopLockVersion": null,
+  "stopLockPersistent": null,
+  "stopNotificationSentAt": null,
+  "startedAt": 1778384059285,
+  "initialBankrollPusd": 45.240397,
+  "initialBankrollAt": 1778384061188,
+  "lastTelegramUpdateId": 0,
+  "trades": [],
+  "pnl": []
+}

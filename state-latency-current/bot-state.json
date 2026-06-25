@@ -1,0 +1,41 @@
+{
+  "stopped": false,
+  "stoppedAt": null,
+  "stopReason": null,
+  "stopLockVersion": null,
+  "stopLockPersistent": null,
+  "stopNotificationSentAt": null,
+  "startedAt": 1778633677615,
+  "initialBankrollPusd": 33.826603,
+  "initialBankrollAt": 1778633678862,
+  "lastTelegramUpdateId": 0,
+  "trades": [
+    {
+      "id": "dry-run-1778621786302",
+      "ts": 1778621786302,
+      "mode": "dry_run",
+      "marketSlug": "btc-updown-5m-1778621700",
+      "conditionId": "0x6e3a96509718f64a1719473c8f9a1a2028a564403d5cd7ae1ca7f4dc57eb9803",
+      "outcome": "Down",
+      "tokenId": "95702364407155354111967885846823211571543298200938086018094148936338846159024",
+      "side": "BUY",
+      "shares": 8.779369346960923,
+      "avgPrice": 0.33,
+      "notional": 2.8971918844971047,
+      "fee": 0.13622759916443997,
+      "orderId": "dry-run-1778621786302",
+      "tradeIds": []
+    }
+  ],
+  "pnl": [
+    {
+      "id": "0x6e3a96509718f64a1719473c8f9a1a2028a564403d5cd7ae1ca7f4dc57eb9803-1778622001474",
+      "ts": 1778622001474,
+      "marketSlug": "btc-updown-5m-1778621700",
+      "conditionId": "0x6e3a96509718f64a1719473c8f9a1a2028a564403d5cd7ae1ca7f4dc57eb9803",
+      "outcome": "Down",
+      "realizedPnl": 5.745949863299379,
+      "reason": "captured_chainlink_resolution"
+    }
+  ]
+}

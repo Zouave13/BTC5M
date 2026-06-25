@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.*
+state
+logs
+analysis_summary.json
+btc_5m_markets.json
